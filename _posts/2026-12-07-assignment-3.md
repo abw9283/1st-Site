@@ -52,6 +52,7 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
  Map 1. Map generated using dataset created by Google Gemini. 
 </p>
 
+
 <div style="width:100%; height:70vh;">
   <iframe
     src="{{ '/assets/Maps/claude map.html' | relative_url }}"
@@ -62,6 +63,7 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
 <p style="font-size: 0.75em; font-style: italic;">
  Map 2. Map generated using dataset created by Claude. 
 </p>
+
 
 <div style="width:100%; height:70vh;">
   <iframe
@@ -90,6 +92,7 @@ I encountered more significant problems during the second experiment, when I att
 <p style="font-size: 0.75em; font-style: italic;">
  Map 4. Business locations beginning with 'S', mapped using standardised geocodable addresses. 
 </p>
+
 
 <div style="width:100%; height:70vh;">
   <iframe
