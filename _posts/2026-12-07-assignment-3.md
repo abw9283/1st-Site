@@ -22,7 +22,7 @@ The two sections presented quite different challenges. While the solar housing d
 <img src="{{ '/assets/images/r.jpeg' | relative_url }}"
      alt="Solar housing developments map"
      style="width: 50%; height: auto; display: block; margin: 0 auto;">
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
   Figure 1. Unclear addresses and names on the right hand side of the page
 </p>
 
@@ -31,7 +31,7 @@ In comparison, I found the solar housing section much easier to process. The dir
 <img src="{{ '/assets/images/k.jpeg' | relative_url }}"
      alt="Solar housing developments map"
      style="width: 50%; height: auto; display: block; margin: 0 auto;">
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
   Figure 2. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
 </p>
 
@@ -48,7 +48,7 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
  Map 1. Map generated using dataset created by Google Gemini. 
 </p>
 
@@ -59,7 +59,7 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
  Map 2. Map generated using dataset created by Claude. 
 </p>
 
@@ -70,7 +70,7 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
  Map 3. Map generated using dataset created by ChatGPT. 
 </p>
 
@@ -87,7 +87,7 @@ I encountered more significant problems during the second experiment, when I att
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
  Map 4. Business locations beginning with 'S', mapped using standardised geocodable addresses. 
 </p>
 
@@ -98,7 +98,7 @@ I encountered more significant problems during the second experiment, when I att
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.65em; font-style: italic;">
+<p style="font-size: 0.75em; font-style: italic;">
 Map 5. Business locations beginning with 'S', mapped using raw addresses extracted from the directory by Claude    
 </p>
 
