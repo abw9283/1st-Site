@@ -42,8 +42,10 @@ The most noticeable problems appeared when geocoding the business addresses. Pro
     loading="lazy">
   </iframe>
 </div>
+<p style="font-size: 0.85em; font-style: italic;">
+ Map 1. Business locations beginning with 'S', mapped using standardised geocodable addresses. 
+</p>
 
-Map 1. Business locations beginning with 'S', mapped using standardised geocodable addresses.
 
 <div style="width:100%; height:70vh;">
   <iframe
@@ -52,5 +54,8 @@ Map 1. Business locations beginning with 'S', mapped using standardised geocodab
     loading="lazy">
   </iframe>
 </div>
+<p style="font-size: 0.85em; font-style: italic;">
+Map 2. Business locations beginning with 'S', mapped using raw addresses extracted from the directory by Claude    
+</p>
 
-Map 2. Business locations beginning with 'S', mapped using raw addresses extracted from the directory by Claude
+
