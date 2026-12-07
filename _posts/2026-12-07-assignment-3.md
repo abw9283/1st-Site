@@ -22,7 +22,7 @@ The two sections presented quite different challenges. While the solar housing d
 <img src="{{ '/assets/images/r.jpeg' | relative_url }}"
      alt="Solar housing developments map"
      style="width: 50%; height: auto; display: block; margin: 0 auto;">
-<p style="font-size: 0.85em; font-style: italic;">
+<p style="font-size: 0.65em; font-style: italic;">
   Figure 1. Unclear addresses and names on the right hand side of the page
 </p>
 
@@ -31,8 +31,8 @@ In comparison, I found the solar housing section much easier to process. The dir
 <img src="{{ '/assets/images/k.jpeg' | relative_url }}"
      alt="Solar housing developments map"
      style="width: 50%; height: auto; display: block; margin: 0 auto;">
-<p style="font-size: 0.85em; font-style: italic;">
-  Figure 1. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
+<p style="font-size: 0.65em; font-style: italic;">
+  Figure 2. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
 </p>
 
 For the extraction process, I experimented with Claude, ChatGPT and Google Gemini. I initially uploaded screenshots of the business listings to Claude and asked it to extract business names, addresses and telephone numbers into a structured dataset. I then provided an example of the address format required by PostiCloud and asked Claude to standardise the extracted addresses for geocoding. My intention was to minimise formatting inconsistencies before transferring the information into mapping software.
@@ -48,8 +48,8 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.85em; font-style: italic;">
- Map 1.  Interactive map generated using Gemini generated dataset. 
+<p style="font-size: 0.65em; font-style: italic;">
+ Map 1. Map generated using dataset created by Google Gemini. 
 </p>
 
 <div style="width:100%; height:70vh;">
@@ -59,8 +59,8 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.85em; font-style: italic;">
- Map 2.  Interactive map generated using Claude generated dataset. 
+<p style="font-size: 0.65em; font-style: italic;">
+ Map 2. Map generated using dataset created by Claude. 
 </p>
 
 <div style="width:100%; height:70vh;">
@@ -70,11 +70,11 @@ My approach relates to Stewart and Sinha’s (2025) research into extracting str
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.85em; font-style: italic;">
- Map 3.  Interactive map generated using ChatGPT generated dataset. 
+<p style="font-size: 0.65em; font-style: italic;">
+ Map 3. Map generated using dataset created by ChatGPT. 
 </p>
 
-When comparing the three generated maps with the original in Figure 1, I found that all three reproduced the general geographical distribution of the housing developments reasonably well. However, I identified one misplaced location in the ChatGPT dataset. The entry concerned Buckmaster Industries, whose office address was P.O. Box 730, Sunnymead, CA 92388, and whose associated project was Blue Skies Radiant Homes. This exposed an important distinction between extracting a company's address and identifying the actual location of its project. An organisation's postal address does not necessarily correspond to the geographical location of a housing development. Although the maps appeared broadly similar, this discrepancy demonstrated that visual similarity alone is not sufficient to establish the accuracy of individual records.
+When comparing the three generated maps with the original in Figure 2, I found that all three reproduced the general geographical distribution of the housing developments reasonably well. However, I identified one misplaced location in both datasets created by ChatGPT and Google Gemini. Surprisingly the entry concerned in both datasets was 'Buckmaster Industries, whose office address was P.O. Box 730, Sunnymead, CA 92388', and whose associated project was 'Blue Skies Radiant Homes'. This exposed an important distinction between extracting a company's address and identifying the actual location of its project. An organisation's postal address does not necessarily correspond to the geographical location of a housing development. Although the maps appeared broadly similar, this discrepancy demonstrated that visual similarity alone is not sufficient to establish the accuracy of individual records.
 
 I encountered more significant problems during the second experiment, when I attempted to geocode the business addresses. Although providing Claude with an example improved the consistency of the formatting, it could not resolve information that was missing from the original scans. In some cases, the model appeared to fill in gaps rather than preserve uncertainty. For example, one address appeared as ‘17…3 San Andres Street, #1’, with the missing digit impossible to identify from the scan. Instead of flagging the address as incomplete, Claude returned ‘San Andres Street, Santa Barbara, CA’ for geocoding. This allowed the mapping software to generate a location, but there was no guarantee that it represented the correct business premises. I realised that an address producing a geographical point is not necessarily an accurate address.
 
@@ -87,7 +87,7 @@ I encountered more significant problems during the second experiment, when I att
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.85em; font-style: italic;">
+<p style="font-size: 0.65em; font-style: italic;">
  Map 4. Business locations beginning with 'S', mapped using standardised geocodable addresses. 
 </p>
 
@@ -98,7 +98,7 @@ I encountered more significant problems during the second experiment, when I att
     loading="lazy">
   </iframe>
 </div>
-<p style="font-size: 0.85em; font-style: italic;">
+<p style="font-size: 0.65em; font-style: italic;">
 Map 5. Business locations beginning with 'S', mapped using raw addresses extracted from the directory by Claude    
 </p>
 
