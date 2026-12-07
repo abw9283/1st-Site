@@ -23,12 +23,10 @@ In contrast, extracting the solar housing development information was relatively
 
 <img src="{{ '/assets/images/k.jpeg' | relative_url }}"
      alt="Solar housing developments map"
-     style="width: 50%; height: auto; display: block;">
-     
-<img src="{{ '/assets/images/k.jpeg' | relative_url }}"
-     alt="Solar housing developments map"
      style="width: 50%; height: auto; display: block; margin: 0 auto;">
-Figure 1. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
+<p style="font-size: 0.85em; font-style: italic;">
+  Figure 1. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
+</p>
 
 To automate extraction, I experimented with Claude, ChatGPT and Google Gemini. For the business directory, I uploaded screenshots to Claude and asked it to create a dataset containing business names, addresses and telephone numbers. I then provided an example of the address format required by PostiCloud and asked Claude to convert the extracted addresses into a geocodable format. This was intended to reduce formatting inconsistencies.
 
