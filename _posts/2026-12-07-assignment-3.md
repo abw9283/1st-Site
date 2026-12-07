@@ -21,7 +21,9 @@ The two sections provided different geographical information and different level
 
 In contrast, extracting the solar housing development information was relatively straightforward. The directory already provided a map identifying the geographical distribution of the developments, alongside information about individual projects. This made it easier to identify the spatial elements and organise them into a dataset. I used this material to recreate the geographical representation and compare the results produced by the three LLMs.
 
-<img src="{{ '/assets/images/k.jpg' | relative_url }}" style="zoom:50%;" />
+<img src="/assets/images/k.jpeg"
+     alt="Solar housing developments map"
+     style="width: 50%; height: auto; display: block;">
 
 Figure 1. Original geographical representation of solar housing developments in the 1980 California Solar Business Directory.
 
