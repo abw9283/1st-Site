@@ -117,4 +117,4 @@ Overall, this assignment gave me a better understanding of both the opportunitie
 
 The most valuable aspect of using LLMs was the time they saved when converting printed information into structured datasets. However, I learned that successful data extraction and geographical accuracy are two different things. A correctly formatted CSV does not guarantee that its contents are accurate, just as an interactive map does not automatically provide a reliable representation of the historical source. Ultimately, this project showed me the importance of combining automated extraction with human verification, recording uncertainty rather than allowing missing information to be inferred, and checking visualisations against the original material wherever possible.
 
-READY FOR GRADING
+READY FOR GRADINg
