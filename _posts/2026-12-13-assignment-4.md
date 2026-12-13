@@ -8,11 +8,11 @@ With this in mind, I decided to explore New Zealand's GeoNames dataset and map t
 
 During the initial data analysis, I asked Google Gemini, the LLM I chose for this assignment, to identify information about Maori communities and where they reside. The LLM filtered the data using keyword and toponym matching, scanning all 67,228 records using whole word, case insensitive regular expressions to identify explicit Maori settlement, social and cultural terms. It used the following categories:
 
-    1. Meeting houses and tribal centres: Marae (148 matches) and whare (28 matches).
+1. Meeting houses and tribal centres: Marae (148 matches) and whare (28 matches).
     
-    2. Fortified and traditional settlements: Pa / pā (319 matches) and kainga (6 matches).
+2. Fortified and traditional settlements: Pa / pā (319 matches) and kainga (6 matches).
     
-    3. Social groups and sacred or cultural sites: Māori (74 matches), iwi (10 matches), hapū (4 matches) and urupā (2 matches).
+3. Social groups and sacred or cultural sites: Māori (74 matches), iwi (10 matches), hapū (4 matches) and urupā (2 matches).
 
 From there, certain data points were excluded based on their feature codes. These included HSTS (248 historical/prehistoric pā sites), ANS (3 ancient archaeological sites), PPLQ (2 abandoned settlements), CMTY (1 cemetery/urupā), PRK (1 historic reserve) and RSTN (1 former railway station). This was done to avoid including historical and unrelated locations that would not accurately represent the present day geographical distribution of Māori communities.
 
@@ -35,7 +35,7 @@ One interesting pattern I immediately noticed was that the vast majority of the 
 
 <img src="{{ '/assets/images/Uni.jpeg' | relative_url }}"
      alt="Solar housing developments map"
-     style="width: 70%; height: 80%; display: block; margin: 0 auto;">
+     style="width: 100%; height:100%; display: block; margin: 0 auto;">
 <p style="font-size: 0.75em; font-style: italic;">
   Figure 1. Map of Universities/Campuses 
 </p>
@@ -48,7 +48,7 @@ With regard to sporting infrastructure, vast majoirty of the identified venues h
 
 <img src="{{ '/assets/images/Sport.jpeg' | relative_url }}"
      alt="Solar housing developments map"
-     style="width: 50%; height: auto; display: block; margin: 0 auto;">
+     style="width: 100%; height: 100%; display: block; margin: 0 auto;">
 <p style="font-size: 0.75em; font-style: italic;">
   Figure 2. Map of major sporting stadiums and athleic fields
 </p>
