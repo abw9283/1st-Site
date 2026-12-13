@@ -32,7 +32,7 @@ One interesting pattern I immediately noticed was that the vast majority of the 
 
 <img src="{{ '/assets/images/Uni.jpeg' | relative_url }}"
      alt="Solar housing developments map"
-     style="width: auto; height: auto; display: block; margin: 0 auto;">
+     style="width: 70%; height: 80%; display: block; margin: 0 auto;">
 <p style="font-size: 0.75em; font-style: italic;">
   Figure 1. Map of Universities/Campuses 
 </p>
