@@ -8,9 +8,10 @@ With this in mind, I decided to explore New Zealand's GeoNames dataset and map t
 
 
 During the initial data analysis, I asked Google Gemini, the LLM I chose for this assignment, to identify information about Maori communities and where they reside. The LLM filtered the data using keyword and toponym matching, scanning all 67,228 records using whole word, case insensitive regular expressions to identify explicit Maori settlement, social and cultural terms. It used the following categories:
-Meeting houses and tribal centres: Marae (148 matches) and whare (28 matches).
-Fortified and traditional settlements: Pa / pā (319 matches) and kainga (6 matches).
-Social groups and sacred or cultural sites: Māori (74 matches), iwi (10 matches), hapū (4 matches) and urupā (2 matches).
+    1. Meeting houses and tribal centres: Marae (148 matches) and whare (28 matches).
+    2. Fortified and traditional settlements: Pa / pā (319 matches) and kainga (6 matches).
+    3. Social groups and sacred or cultural sites: Māori (74 matches), iwi (10 matches), hapū (4 matches) and urupā (2 matches).
+
 From there, certain data points were excluded based on their feature codes. These included HSTS (248 historical/prehistoric pā sites), ANS (3 ancient archaeological sites), PPLQ (2 abandoned settlements), CMTY (1 cemetery/urupā), PRK (1 historic reserve) and RSTN (1 former railway station). This was done to avoid including historical and unrelated locations that would not accurately represent the present day geographical distribution of Māori communities.
 
 Afterwards, I asked Gemini to locate data points suggesting the presence of educational institutions, such as schools, universities and campuses. It identified 12 universities/campuses. During my preliminary research, I found that there are approximately 2,500 schools in the country. Surprisingly, the GeoNames dataset only consisted of 25 data points with the feature code SCH.
@@ -31,11 +32,11 @@ Map of New Zealand's present Maori settlements, sporting infrastructure and uinv
 One interesting pattern I immediately noticed was that the vast majority of the identified Maori community locations were concentrated in the North Island. Out of the 203 data points, only seven were located in the South Island. However, higher education institutions such as universities were distributed relatively evenly across the two islands, whereas sporting infrastructure was again more concentrated in the northern part of the country.
 sc1
 
-These observations also allowed me to compare the map with my preliminary research. I came across a paper titled Looking Back and Looking Forward: Understanding and Addressing the Inequities for Māori in Aotearoa New Zealand's Education System, which argues that educational inequalities experienced by Maori are not accidental or the result of Maori students having less academic ability. Instead, it discusses the lack of recognition given to the Maori language and culture within the local education curriculum.
+These observations also allowed me to compare the map with my preliminary research. I came across a paper titled, _Looking Back and Looking Forward: Understanding and Addressing the Inequities for Māori in Aotearoa New Zealand's Education System_, which argues that educational inequalities experienced by Maori are not accidental or the result of Maori students having less academic ability. Instead, it discusses the lack of recognition given to the Maori language and culture within the local education curriculum.
 
 Although my map does not directly support or disprove the arguments made in the paper, it provides an interesting geographical perspective. At first glance, the distribution of universities does not necessarily correspond with the concentration of Maori communities identified in the dataset. However, considering that approximately 76–77% of New Zealand's population lives in the North Island, it is difficult to draw a definitive conclusion about inequality in access to higher education.
 
-With regard to sporting infrastructure, 9 of the 13 of the identified venues host international as well as provincial rugby union games, and all are located in the North Island. This reinforces my initial observations about the significant presence of rugby in Maori communities. However, the geographical distribution of stadiums alone cannot establish the popularity of rugby among Maori or prove differences in sporting preferences between Maori and other communities.
+With regard to sporting infrastructure, vast majoirty of the identified venues host international as well as provincial rugby union games, and all are located in the North Island. This reinforces my initial observations about the significant presence of rugby in Maori communities. However, the geographical distribution of stadiums alone cannot establish the popularity of rugby among Maori or prove differences in sporting preferences between Maori and other communities.
 sc2
 
 Around 99% of the technical work was done by the LLM. Apart from providing prompts and making a few adjustments to achieve the required output, Gemini read through approximately 67,000 data points, identified the relevant geographical information, filtered the required data and created the entirety of the map.
