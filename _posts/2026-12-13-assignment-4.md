@@ -6,7 +6,6 @@ As an avid sports fan, over the years I have noticed that the New Zealand cricke
 I do not have extensive knowledge of New Zealand's physical and human geography. However, through rugby and following New Zealand's annual provincial men's rugby union competition, I have developed a general understanding of the different regions and provinces of the country. Through various news articles and other sources, I have also learned that the indigenous Maori community is marginalised and, much like indigenous populations in other Commonwealth countries, continues to face the consequences of colonialism.
 With this in mind, I decided to explore New Zealand's GeoNames dataset and map the different Maori communities present today, alongside their access to public education in the form of higher education institutions. I also wanted to explore the availability of sporting infrastructure, particularly rugby facilities, to identify any interesting geographical patterns.
 
-
 During the initial data analysis, I asked Google Gemini, the LLM I chose for this assignment, to identify information about Maori communities and where they reside. The LLM filtered the data using keyword and toponym matching, scanning all 67,228 records using whole word, case insensitive regular expressions to identify explicit Maori settlement, social and cultural terms. It used the following categories:
     1. Meeting houses and tribal centres: Marae (148 matches) and whare (28 matches).
     2. Fortified and traditional settlements: Pa / pā (319 matches) and kainga (6 matches).
@@ -30,14 +29,26 @@ Map of New Zealand's present Maori settlements, sporting infrastructure and uinv
 </p>
 
 One interesting pattern I immediately noticed was that the vast majority of the identified Maori community locations were concentrated in the North Island. Out of the 203 data points, only seven were located in the South Island. However, higher education institutions such as universities were distributed relatively evenly across the two islands, whereas sporting infrastructure was again more concentrated in the northern part of the country.
-sc1
+
+<img src="{{ '/assets/images/Uni.jpeg' | relative_url }}"
+     alt="Solar housing developments map"
+     style="width: 50%; height: auto; display: block; margin: 0 auto;">
+<p style="font-size: 0.75em; font-style: italic;">
+  Figure 1. Map of Universities/Campuses 
+</p>
 
 These observations also allowed me to compare the map with my preliminary research. I came across a paper titled, _Looking Back and Looking Forward: Understanding and Addressing the Inequities for Māori in Aotearoa New Zealand's Education System_, which argues that educational inequalities experienced by Maori are not accidental or the result of Maori students having less academic ability. Instead, it discusses the lack of recognition given to the Maori language and culture within the local education curriculum.
 
 Although my map does not directly support or disprove the arguments made in the paper, it provides an interesting geographical perspective. At first glance, the distribution of universities does not necessarily correspond with the concentration of Maori communities identified in the dataset. However, considering that approximately 76–77% of New Zealand's population lives in the North Island, it is difficult to draw a definitive conclusion about inequality in access to higher education.
 
 With regard to sporting infrastructure, vast majoirty of the identified venues host international as well as provincial rugby union games, and all are located in the North Island. This reinforces my initial observations about the significant presence of rugby in Maori communities. However, the geographical distribution of stadiums alone cannot establish the popularity of rugby among Maori or prove differences in sporting preferences between Maori and other communities.
-sc2
+
+<img src="{{ '/assets/images/Sport.jpeg' | relative_url }}"
+     alt="Solar housing developments map"
+     style="width: 50%; height: auto; display: block; margin: 0 auto;">
+<p style="font-size: 0.75em; font-style: italic;">
+  Figure 2. Map of major sporting stadiums and athleic fields
+</p>
 
 Around 99% of the technical work was done by the LLM. Apart from providing prompts and making a few adjustments to achieve the required output, Gemini read through approximately 67,000 data points, identified the relevant geographical information, filtered the required data and created the entirety of the map.
 
