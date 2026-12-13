@@ -16,7 +16,17 @@ From there, certain data points were excluded based on their feature codes. Thes
 Afterwards, I asked Gemini to locate data points suggesting the presence of educational institutions, such as schools, universities and campuses. It identified 12 universities/campuses. During my preliminary research, I found that there are approximately 2,500 schools in the country. Surprisingly, the GeoNames dataset only consisted of 25 data points with the feature code SCH.
 
 Additionally, I wanted to investigate whether there was any relationship between Maori communities and the popularity of rugby. I explored this by plotting the sporting infrastructure available in the country, including sports stadiums and major athletic parks. Although this approach is not necessarily the most efficient way of understanding the popularity of the sport, it provides a general idea of the geographical distribution of sporting infrastructure in relation to Maori communities. 
-Figure 1.
+
+<div style="width:100%; height:70vh;">
+  <iframe
+    src="{{ '/assets/Maps/nz_present_maori_satellite.html' | relative_url }}"
+    style="width:100%; height:100%; border:0;"
+    loading="lazy">
+  </iframe>
+</div>
+<p style="font-size: 0.75em; font-style: italic;">
+Map of New Zealand's present Maori settlements, sporting infrastructure and uinversties. 
+</p>
 
 One interesting pattern I immediately noticed was that the vast majority of the identified Maori community locations were concentrated in the North Island. Out of the 203 data points, only seven were located in the South Island. However, higher education institutions such as universities were distributed relatively evenly across the two islands, whereas sporting infrastructure was again more concentrated in the northern part of the country.
 sc1
