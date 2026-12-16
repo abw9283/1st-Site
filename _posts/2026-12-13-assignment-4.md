@@ -84,4 +84,4 @@ A dataset containing time-series information showing the movement and geographic
 
 Ultimately, this demonstrates that geographical data is not simply an objective collection of information waiting to be visualised. The decisions made when selecting, categorising and filtering data directly influence the patterns that become visible. In this case, the map represents the Maori communities that could be identified through the selected GeoNames terminology, rather than necessarily representing their complete geographical distribution. While the LLM made the process significantly more efficient, the decisions behind what information was included and excluded remained important.
 
-
+READY FOR GRADING
